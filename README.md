@@ -29,6 +29,7 @@ pip install requests
 # ติดตั้งสำหรับการทดสอบ Asynchronous
 pip install aiohttp
 
+## ![Uploading Screenshot 2026-12-11 103340.png…]()
 ผลลัพท์การทำงาน
 
 Multithreading
