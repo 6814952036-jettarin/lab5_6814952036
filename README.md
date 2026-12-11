@@ -35,9 +35,11 @@ pip install aiohttp
 
 **Multithreading**
 
-<img width="905" height="246" alt="Screenshot 2026-12-11 103340" src="https://github.com/user-attachments/assets/beef660c-..." />
+<img width="905" height="246" alt="Screenshot 2026-12-11 103340" src="https://github.com/user-attachments/assets/aa770fc9-6c93-47d9-90bf-931a8b90ab87" />
+
 
 **Asynchronous**
 
-<img width="1919" height="1079" alt="Screenshot 2026-12-11 103401" src="https://github.com/user-attachments/assets/8cc737c0-..." />
+<img width="1919" height="1079" alt="Screenshot 2026-12-11 103401" src="https://github.com/user-attachments/assets/6c0266d3-0f1f-4691-9154-9d8634772567" />
+
 
