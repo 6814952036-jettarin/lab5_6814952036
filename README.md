@@ -33,13 +33,15 @@ pip install aiohttp
 🔴 แบบฝึกหัดที่ 1: Multithreading
 เป็นการใช้ไลบรารี threading ในการเริ่มดาวน์โหลดหน้าเว็บต่างๆ พร้อมกันในเวลาเดียว โดยไม่ต้องรอให้อีกงานเสร็จสิ้นก่อน
 
-ภาพผลลัพธ์การรัน: ผลลัพธ์ Multithreading c:\Users\Lenovo\Pictures\Screenshots\Screenshot 2026-12-11 103340.png
+ภาพผลลัพธ์การรัน: ผลลัพธ์ Multithreading <img width="905" height="246" alt="Screenshot 2026-12-11 103340" src="https://github.com/user-attachments/assets/f8a2e9a2-bd85-4262-bd78-3dd493ada522" />
+
 
 คำอธิบายภาพ: จากภาพด้านบน จะสังเกตเห็นว่าการพิมพ์ข้อความ Starting download สำหรับทุก URL เกิดขึ้นไล่เลี่ยกันทันที ซึ่งแสดงให้เห็นว่า Threads ได้ทำหน้าที่ทำงานขนานกันไปพร้อมๆ กัน
 
 🔵 แบบฝึกหัดที่ 2: Asynchronous Programming (Asyncio)
 เป็นการพัฒนาแบบไม่ซิงโครนัส โดยการนำไลบรารี asyncio และ aiohttp เข้ามาช่วยจัดการงานที่ต้องรอข้อมูลเครือข่ายโดยใช้ทรัพยากรระบบน้อยกว่าการใช้ Thread
 
-ภาพผลลัพธ์การรัน: ผลลัพธ์ Asynchronous c:\Users\Lenovo\Pictures\Screenshots\Screenshot 2026-12-11 103401.png
+ภาพผลลัพธ์การรัน: ผลลัพธ์ Asynchronous <img width="1919" height="1079" alt="Screenshot 2026-12-11 103401" src="https://github.com/user-attachments/assets/5426bac6-d4b2-48d4-97f0-1b49f45c9c57" />
+
 
 คำอธิบายภาพ: โปรแกรมสามารถรันงานพร้อมกันได้โดยทำงานภายใต้ Event Loop ตัวเดียว ช่วยลดภาระการจัดสรรหน่วยความจำและ CPU ประสิทธิภาพสูงกว่าในการทำงานระดับที่ปริมาณ connection สูง
